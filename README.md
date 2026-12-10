@@ -1,3 +1,5 @@
+![AgentShell](docs/AGENTSHELL.jpg)
+
 # AgentShell
 
 > **Pointer document.** The canonical agent contract is [`AGENTS.md`](./AGENTS.md). This file is human-facing orientation only — setup, screenshots loop, and a quick tour. If anything here disagrees with `AGENTS.md`, `AGENTS.md` wins.
